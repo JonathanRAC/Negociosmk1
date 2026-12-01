@@ -1,0 +1,5 @@
+# Fase 02 — PostgreSQL
+32 tablas, RLS de lectura por propietario, escrituras mediante RPC. Las tablas de módulos avanzados son estructura, no funcionalidades completas. RPC disponibles: ensure_profile, create_financial_account, create_category, record_financial_event (income, expense, opening, transfer misma moneda). Montos bigint en unidades menores; balance derivado. Las tasas históricas fuera de moneda base quedan nulas hasta implementar valoración. No se implementan todavía reversión, pagos, reservas, transferencias multimoneda ni change_log automático. No usar en producción.
+
+## Validación local (Docker Desktop activo)
+Desde raíz: `npx supabase start`, `npx supabase db reset`, `npx supabase test db`. Reset destruye datos locales. Para remoto de desarrollo: `npx supabase login`, `npx supabase link --project-ref TU_REF`, `npx supabase db push --dry-run`, `npx supabase db push`. No aplicar a producción sin validar localmente. Las pruebas SQL no se ejecutaron en el entorno de generación (sin PostgreSQL/Docker).

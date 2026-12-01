@@ -1,0 +1,4 @@
+import {DB} from '../../database/local';
+import {backend} from '../../services/supabase';
+let busy=false;
+export async function push(db:DB,user:string){if(!backend)throw Error('Configura Supabase');if(busy)throw Error('Sincronización en curso');busy=true;try{const {data,error}=await backend.auth.getUser();if(error||data.user?.id!==user)throw Error('Sesión no disponible');const rows=await db.getAllAsync<{id:string,rpc:string,payload:string}>('SELECT id,rpc,payload FROM outbox WHERE state<>\'acked\' ORDER BY created,rowid');for(const r of rows){const result=await backend.rpc(r.rpc,JSON.parse(r.payload));if(result.error){await db.runAsync('UPDATE outbox SET error=? WHERE id=?',result.error.message,r.id);throw Error('Sincronización detenida: '+result.error.message);}await db.runAsync("UPDATE outbox SET state='acked',error=NULL WHERE id=?",r.id);}}finally{busy=false;}}

@@ -1,0 +1,678 @@
+
+> finanza-personal@0.11.0 typecheck
+> tsc --noEmit
+
+error TS2468: Cannot find global value 'Promise'.
+app/(tabs)/_layout.tsx(1,20): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+app/(tabs)/_layout.tsx(2,20): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+app/(tabs)/_layout.tsx(3,26): error TS6142: Module '../../src/components/Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+app/(tabs)/_layout.tsx(4,66): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/(tabs)/_layout.tsx(4,341): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/(tabs)/_layout.tsx(4,461): error TS7031: Binding element 'color' implicitly has an 'any' type.
+app/(tabs)/_layout.tsx(4,470): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/(tabs)/accounts.tsx(1,37): error TS6142: Module '../../src/components/FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+app/(tabs)/index.tsx(1,33): error TS6142: Module '../../src/components/FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+app/(tabs)/more.tsx(1,22): error TS6142: Module '../../src/components/Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+app/(tabs)/more.tsx(2,28): error TS6142: Module '../../src/components/Integral' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Integral.tsx', but '--jsx' is not set.
+app/(tabs)/more.tsx(3,27): error TS6142: Module '../../src/components/FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+app/(tabs)/more.tsx(4,39): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/(tabs)/more.tsx(4,59): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/(tabs)/more.tsx(4,73): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/(tabs)/movements.tsx(1,38): error TS6142: Module '../../src/components/FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+app/(tabs)/reports.tsx(1,36): error TS6142: Module '../../src/components/FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+app/_layout.tsx(1,31): error TS6142: Module '../src/modules/auth/context' was resolved to '/mnt/data/v11/finanza-personal-final/src/modules/auth/context.tsx', but '--jsx' is not set.
+app/_layout.tsx(3,21): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+app/_layout.tsx(4,47): error TS2307: Cannot find module '@tanstack/react-query' or its corresponding type declarations.
+app/_layout.tsx(5,35): error TS6142: Module '../src/components/Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+app/_layout.tsx(6,25): error TS2307: Cannot find module 'expo-status-bar' or its corresponding type declarations.
+app/_layout.tsx(8,54): error TS7006: Parameter 's' implicitly has an 'any' type.
+app/_layout.tsx(8,87): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/_layout.tsx(8,129): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/_layout.tsx(8,169): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/_layout.tsx(8,186): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/_layout.tsx(8,265): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/modules/budget.tsx(1,23): error TS6142: Module '../../src/components/Budgets' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Budgets.tsx', but '--jsx' is not set.
+app/modules/budget.tsx(2,40): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/modules/debt.tsx(1,21): error TS6142: Module '../../src/components/Debts' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Debts.tsx', but '--jsx' is not set.
+app/modules/debt.tsx(2,40): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/modules/fixed.tsx(1,25): error TS6142: Module '../../src/components/Recurring' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Recurring.tsx', but '--jsx' is not set.
+app/modules/fixed.tsx(2,40): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/modules/notifications.tsx(1,42): error TS6142: Module '../../src/components/ModuleScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/ModuleScreens.tsx', but '--jsx' is not set.
+app/modules/premium.tsx(1,36): error TS6142: Module '../../src/components/ModuleScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/ModuleScreens.tsx', but '--jsx' is not set.
+app/modules/receivable.tsx(1,21): error TS6142: Module '../../src/components/Debts' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Debts.tsx', but '--jsx' is not set.
+app/modules/receivable.tsx(2,40): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/modules/salary.tsx(1,25): error TS6142: Module '../../src/components/Recurring' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Recurring.tsx', but '--jsx' is not set.
+app/modules/salary.tsx(2,40): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+app/modules/saving.tsx(1,23): error TS6142: Module '../../src/components/ModuleScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/ModuleScreens.tsx', but '--jsx' is not set.
+app/modules/simulator.tsx(1,38): error TS6142: Module '../../src/components/ModuleScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/ModuleScreens.tsx', but '--jsx' is not set.
+app/modules/university.tsx(1,26): error TS6142: Module '../../src/components/University' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/University.tsx', but '--jsx' is not set.
+app/profile.tsx(1,31): error TS6142: Module '../src/components/FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+app/views/[id].tsx(1,35): error TS6142: Module '../../src/components/Integral' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Integral.tsx', but '--jsx' is not set.
+nativewind-env.d.ts(1,23): error TS2688: Cannot find type definition file for 'nativewind/types'.
+packages/domain/debts.ts(2,52): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/debts.ts(2,163): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/money.ts(4,21): error TS2550: Property 'padEnd' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+packages/domain/money.ts(4,55): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/money.ts(6,63): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/money.ts(8,162): error TS2550: Property 'padStart' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+packages/domain/money.ts(8,191): error TS2550: Property 'padStart' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+packages/domain/obligations.ts(2,39): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/obligations.ts(4,87): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/planning.ts(1,145): error TS2550: Property 'isFinite' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/planning.ts(2,107): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/planning.ts(2,197): error TS2583: Cannot find name 'Set'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/planning.ts(2,392): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/planning.ts(2,624): error TS2583: Cannot find name 'BigInt'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2020' or later.
+packages/domain/planning.ts(2,624): error TS2365: Operator '/' cannot be applied to types 'number' and 'bigint'.
+packages/domain/planning.ts(2,637): error TS2583: Cannot find name 'BigInt'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2020' or later.
+packages/domain/planning.ts(2,660): error TS2737: BigInt literals are not available when targeting lower than ES2020.
+packages/domain/planning.ts(3,128): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/planning.ts(3,252): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/reserves.ts(2,44): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+packages/domain/reserves.ts(3,39): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/components/Allocation.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Allocation.tsx(2,21): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/components/Allocation.tsx(3,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/components/Allocation.tsx(4,47): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/Allocation.tsx(5,42): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/Allocation.tsx(10,56): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/Allocation.tsx(10,87): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/Allocation.tsx(10,89): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/Allocation.tsx(10,125): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Allocation.tsx(11,77): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Allocation.tsx(11,125): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Allocation.tsx(12,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(12,54): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(12,66): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(12,145): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(13,2): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(13,30): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Allocation.tsx(13,57): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Allocation.tsx(13,60): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(13,67): error TS2322: Type '{ key: any; label: string; value: any; set: (v: string) => void; }' is not assignable to type '{ label: string; value: string; set: (s: string) => void; }'.
+  Property 'key' does not exist on type '{ label: string; value: string; set: (s: string) => void; }'.
+src/components/Allocation.tsx(13,147): error TS7006: Parameter 'old' implicitly has an 'any' type.
+src/components/Allocation.tsx(13,185): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(14,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(14,41): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Allocation.tsx(14,44): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(14,80): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Allocation.tsx(14,137): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Allocation.tsx(14,424): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Allocation.tsx(14,475): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Allocation.tsx(14,481): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/components/Allocation.tsx(14,499): error TS2347: Untyped function calls may not accept type arguments.
+src/components/Allocation.tsx(14,808): error TS2347: Untyped function calls may not accept type arguments.
+src/components/Allocation.tsx(14,1395): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(1,36): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Budgets.tsx(2,30): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+src/components/Budgets.tsx(3,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/components/Budgets.tsx(4,40): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/Budgets.tsx(5,50): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/Budgets.tsx(10,643): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,677): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,781): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,788): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,824): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Budgets.tsx(10,869): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,917): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,967): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,1013): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,1086): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Budgets.tsx(10,1141): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Budgets.tsx(10,1210): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/Budgets.tsx(10,1532): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/components/Budgets.tsx(10,1581): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,1599): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,1632): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,1716): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Budgets.tsx(10,1818): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(1,43): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Debts.tsx(2,30): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+src/components/Debts.tsx(3,21): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/components/Debts.tsx(4,47): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/Debts.tsx(5,50): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/Debts.tsx(8,466): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Debts.tsx(8,494): error TS7006: Parameter 'y' implicitly has an 'any' type.
+src/components/Debts.tsx(8,855): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Debts.tsx(8,894): error TS2550: Property 'finally' does not exist on type 'Promise<void>'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2018' or later.
+src/components/Debts.tsx(8,942): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1012): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1161): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1168): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1244): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1293): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1371): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1424): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1533): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Debts.tsx(8,1698): error TS7006: Parameter 'y' implicitly has an 'any' type.
+src/components/Debts.tsx(8,1701): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1719): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1782): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1887): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1977): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,1984): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,2005): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,2069): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,2132): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,2194): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,2316): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Debts.tsx(8,2456): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Debts.tsx(8,2508): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(1,43): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/FinanceScreens.tsx(2,20): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/components/FinanceScreens.tsx(3,40): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+src/components/FinanceScreens.tsx(4,85): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/FinanceScreens.tsx(5,26): error TS6142: Module '../modules/auth/context' was resolved to '/mnt/data/v11/finanza-personal-final/src/modules/auth/context.tsx', but '--jsx' is not set.
+src/components/FinanceScreens.tsx(14,96): error TS2550: Property 'padStart' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+src/components/FinanceScreens.tsx(14,135): error TS2550: Property 'padStart' does not exist on type 'string'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2017' or later.
+src/components/FinanceScreens.tsx(16,98): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(16,104): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(16,124): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(17,132): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(17,168): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(17,176): error TS2322: Type '{ key: string; title: string; onPress: () => void; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/FinanceScreens.tsx(18,331): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/FinanceScreens.tsx(18,623): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(18,694): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/FinanceScreens.tsx(19,104): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(19,128): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(19,135): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(19,179): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(19,253): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(19,324): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/FinanceScreens.tsx(19,417): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(19,420): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(19,438): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(19,501): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,236): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,264): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,271): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,280): error TS2322: Type '{ id: string; name: string | undefined; }[]' is not assignable to type '{ id: string; name: string; }[]'.
+  Type '{ id: string; name: string | undefined; }' is not assignable to type '{ id: string; name: string; }'.
+    Types of property 'name' are incompatible.
+      Type 'string | undefined' is not assignable to type 'string'.
+        Type 'undefined' is not assignable to type 'string'.
+src/components/FinanceScreens.tsx(20,453): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,482): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,549): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,551): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,571): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,605): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(20,664): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/FinanceScreens.tsx(20,680): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,682): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,704): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,740): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(20,778): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,833): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,907): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/FinanceScreens.tsx(20,965): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,1010): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,1063): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,1112): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,1189): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/FinanceScreens.tsx(20,1225): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(20,1382): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/FinanceScreens.tsx(20,1484): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,1527): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(20,1530): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,1548): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(20,1608): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(20,1654): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,80): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,109): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,121): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,190): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,221): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,223): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,251): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,347): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,378): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,380): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,416): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,462): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,547): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,583): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,591): error TS2322: Type '{ key: string; label: string; value: string; }' is not assignable to type '{ label: string; value: string; }'.
+  Property 'key' does not exist on type '{ label: string; value: string; }'.
+src/components/FinanceScreens.tsx(21,685): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,741): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,789): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,791): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,828): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,835): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,881): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(21,884): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,950): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,1020): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/FinanceScreens.tsx(21,1083): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(21,1113): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(22,77): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(22,102): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(22,109): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(22,198): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(22,242): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(22,285): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(22,331): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(22,361): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(22,363): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(22,412): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(22,443): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(22,445): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/FinanceScreens.tsx(24,58): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(24,65): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(24,124): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(24,132): error TS2322: Type '{ key: "notifications" | "debt" | "receivable" | "salary" | "fixed" | "budget" | "saving" | "university" | "simulator" | "premium"; secondary: true; title: "Gastos fijos" | "Presupuestos" | ... 7 more ... | "Préstamos"; onPress: () => any; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/FinanceScreens.tsx(25,66): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(25,105): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(25,112): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(25,146): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(25,240): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(25,306): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(25,370): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/FinanceScreens.tsx(25,464): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/FinanceScreens.tsx(25,494): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(1,26): error TS6142: Module './Allocation' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Allocation.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(2,23): error TS6142: Module './Periods' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Periods.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(3,26): error TS6142: Module './University' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/University.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(4,21): error TS6142: Module './Debts' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Debts.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(5,25): error TS6142: Module './Recurring' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Recurring.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(6,23): error TS6142: Module './Budgets' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Budgets.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(7,23): error TS6142: Module './ModuleScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/ModuleScreens.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(8,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Integral.tsx(9,44): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/components/Integral.tsx(10,46): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+src/components/Integral.tsx(11,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/components/Integral.tsx(12,67): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(13,50): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/Integral.tsx(31,59): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(31,82): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(31,100): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(31,142): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(31,150): error TS2322: Type '{ key: string; secondary: true; title: string; onPress: () => any; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/Integral.tsx(32,178): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,205): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,229): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,256): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,314): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,359): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,403): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,427): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,444): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(32,454): error TS2322: Type '{ key: any; title: string; group: number; }' is not assignable to type '{ title: string; group: number; }'.
+  Property 'key' does not exist on type '{ title: string; group: number; }'.
+src/components/Integral.tsx(32,489): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(34,253): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(34,303): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(34,361): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(34,411): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(34,442): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/Integral.tsx(34,444): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(35,16): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Integral.tsx(35,52): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Integral.tsx(37,8): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(37,44): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(37,95): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(37,102): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(37,141): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(37,148): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,10): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,24): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,109): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,116): error TS2322: Type 'string | undefined' is not assignable to type 'string'.
+  Type 'undefined' is not assignable to type 'string'.
+src/components/Integral.tsx(38,292): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,416): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,527): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,529): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,558): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,648): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,650): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,685): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,719): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(38,792): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,794): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,816): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,852): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(38,923): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,925): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,1019): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(38,1076): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(39,22): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(39,29): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(39,86): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(39,138): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(39,141): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(39,149): error TS2322: Type '{ key: any; secondary: true; title: string; onPress: () => any; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/Integral.tsx(39,250): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/Integral.tsx(39,332): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(40,22): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(40,53): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(40,104): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(40,107): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(40,115): error TS2322: Type '{ key: any; secondary: true; title: string; onPress: () => any; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/Integral.tsx(40,233): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(41,12): error TS2550: Property 'includes' does not exist on type 'number[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/Integral.tsx(41,38): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(41,45): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(41,84): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(41,144): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Integral.tsx(41,335): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(41,376): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/Integral.tsx(41,453): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/Integral.tsx(41,497): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(41,500): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(41,600): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(42,8): error TS2550: Property 'includes' does not exist on type 'number[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/Integral.tsx(42,25): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(42,37): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(42,147): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(42,155): error TS2322: Type '{ key: string; label: string; value: string; }' is not assignable to type '{ label: string; value: string; }'.
+  Property 'key' does not exist on type '{ label: string; value: string; }'.
+src/components/Integral.tsx(42,249): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(42,318): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/Integral.tsx(42,366): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/Integral.tsx(42,368): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Integral.tsx(43,13): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(43,20): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(43,86): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(43,136): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(43,199): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(43,357): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(44,28): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(44,35): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(44,105): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Integral.tsx(45,20): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(46,20): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(46,74): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Integral.tsx(47,10): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/components/Integral.tsx(47,27): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(47,34): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,1): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,8): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,54): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,62): error TS2322: Type '{ key: string; secondary: true; title: string; onPress: () => any; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/Integral.tsx(48,183): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,270): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,343): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,350): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,394): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,428): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Integral.tsx(48,501): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(1,36): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/ModuleScreens.tsx(2,30): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+src/components/ModuleScreens.tsx(3,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/components/ModuleScreens.tsx(4,47): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/ModuleScreens.tsx(5,58): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/ModuleScreens.tsx(10,385): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(10,422): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,450): error TS2339: Property 'find' does not exist on type 'readonly [readonly ["budget", "Presupuestos"], readonly ["salary", "Sueldo"], readonly ["fixed", "Gastos fijos"], readonly ["saving", "Ahorros"], readonly ["debt", "Deudas"], readonly ["receivable", "Préstamos"], readonly ["university", "Universidad"], readonly [...], readonly [...], readonly [...]]'.
+src/components/ModuleScreens.tsx(10,455): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(10,483): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,495): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,574): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(10,576): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(10,603): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,717): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,724): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,770): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,819): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,881): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,961): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/ModuleScreens.tsx(10,1198): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,1246): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(10,1249): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,1267): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,1288): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,1347): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(10,1434): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/ModuleScreens.tsx(10,1569): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,152): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(11,183): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(11,185): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(11,211): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,253): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,265): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,341): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,348): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,396): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,492): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,675): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(11,950): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(11,971): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(12,34): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(12,68): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(12,80): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(12,126): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,253): error TS7006: Parameter 'e' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(13,288): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,324): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,331): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,374): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,426): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,465): error TS7006: Parameter 'p' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(13,468): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,486): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,517): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(13,585): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,344): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(15,372): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(15,399): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,428): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,509): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,516): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,558): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,607): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,676): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,745): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/ModuleScreens.tsx(15,914): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/ModuleScreens.tsx(15,917): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,935): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,997): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,1049): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,1129): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,1136): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,1157): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,1234): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/ModuleScreens.tsx(15,1242): error TS2322: Type '{ key: number; disabled: any; title: string; onPress: () => undefined; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/ModuleScreens.tsx(15,1348): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/ModuleScreens.tsx(15,1465): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Periods.tsx(2,40): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/Periods.tsx(3,42): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/Periods.tsx(6,8): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,50): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,100): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,185): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,281): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/Periods.tsx(6,329): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/Periods.tsx(6,390): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/Periods.tsx(6,420): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/Periods.tsx(6,422): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/Periods.tsx(6,460): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/Periods.tsx(6,491): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/Periods.tsx(6,493): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/Periods.tsx(6,518): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,533): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,549): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,600): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,650): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Periods.tsx(6,722): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(1,36): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Recurring.tsx(2,30): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+src/components/Recurring.tsx(3,40): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/Recurring.tsx(4,50): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/Recurring.tsx(7,481): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Recurring.tsx(7,509): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/Recurring.tsx(7,536): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,605): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,724): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,731): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,777): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,826): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,862): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/Recurring.tsx(7,934): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,988): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1043): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1101): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1175): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Recurring.tsx(7,1389): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1468): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Recurring.tsx(7,1549): error TS7006: Parameter 'o' implicitly has an 'any' type.
+src/components/Recurring.tsx(7,1552): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1570): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1601): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1661): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1764): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1771): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1809): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,1863): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Recurring.tsx(7,2001): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/Recurring.tsx(7,2148): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(1,33): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/Screen.tsx(2,71): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/components/Screen.tsx(3,28): error TS2307: Cannot find module 'react-native-safe-area-context' or its corresponding type declarations.
+src/components/Screen.tsx(4,25): error TS2307: Cannot find module 'expo-router' or its corresponding type declarations.
+src/components/Screen.tsx(5,22): error TS2307: Cannot find module 'zustand' or its corresponding type declarations.
+src/components/Screen.tsx(6,62): error TS7006: Parameter 'set' implicitly has an 'any' type.
+src/components/Screen.tsx(6,94): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/Screen.tsx(7,38): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/Screen.tsx(8,143): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(8,235): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(8,334): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(8,423): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(8,488): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(9,109): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(10,110): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(11,96): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(11,118): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(11,144): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(12,170): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(12,426): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/Screen.tsx(13,73): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(1,24): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/components/University.tsx(2,21): error TS2307: Cannot find module 'react-native' or its corresponding type declarations.
+src/components/University.tsx(3,47): error TS6142: Module './Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/components/University.tsx(4,50): error TS6142: Module './FinanceScreens' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/FinanceScreens.tsx', but '--jsx' is not set.
+src/components/University.tsx(9,39): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/University.tsx(10,26): error TS7006: Parameter 'x' implicitly has an 'any' type.
+src/components/University.tsx(11,28): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/University.tsx(11,67): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/University.tsx(12,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(12,42): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(13,2): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(13,9): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(13,103): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(13,111): error TS2322: Type '{ key: string; label: string; value: string; }' is not assignable to type '{ label: string; value: string; }'.
+  Property 'key' does not exist on type '{ label: string; value: string; }'.
+src/components/University.tsx(13,155): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/University.tsx(13,174): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/University.tsx(13,218): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/components/University.tsx(13,220): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/University.tsx(14,2): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(14,71): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(14,79): error TS2322: Type '{ key: string; secondary: true; disabled: any; title: string; onPress: () => undefined; }' is not assignable to type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+  Property 'key' does not exist on type '{ title: string; onPress: () => void; disabled?: boolean | undefined; secondary?: boolean | undefined; }'.
+src/components/University.tsx(14,131): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/University.tsx(15,2): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(15,21): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(15,74): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(15,106): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(15,155): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(15,204): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(15,270): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(16,2): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(16,223): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/components/University.tsx(16,257): error TS7006: Parameter 'c' implicitly has an 'any' type.
+src/components/University.tsx(17,12): error TS7006: Parameter 'm' implicitly has an 'any' type.
+src/components/University.tsx(17,15): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(17,33): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(17,71): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/components/University.tsx(17,110): error TS7006: Parameter 'a' implicitly has an 'any' type.
+src/components/University.tsx(17,166): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/config/env.ts(2,14): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/config/env.ts(3,14): error TS2580: Cannot find name 'process'. Do you need to install type definitions for node? Try `npm i --save-dev @types/node`.
+src/database/local.ts(1,25): error TS2307: Cannot find module 'expo-sqlite' or its corresponding type declarations.
+src/database/local.ts(2,30): error TS2307: Cannot find module 'expo-secure-store' or its corresponding type declarations.
+src/database/local.ts(3,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/database/local.ts(6,93): error TS2550: Property 'from' does not exist on type 'ArrayConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/database/local.ts(6,135): error TS7006: Parameter 'b' implicitly has an 'any' type.
+src/database/repositories/debts.ts(1,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/database/repositories/debts.ts(8,163): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/database/repositories/debts.ts(8,272): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/debts.ts(8,278): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/debts.ts(9,149): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/debts.ts(9,155): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/debts.ts(9,173): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/finance.ts(2,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/database/repositories/finance.ts(7,116): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/database/repositories/finance.ts(7,234): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/finance.ts(7,240): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/finance.ts(8,102): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/database/repositories/finance.ts(8,219): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/finance.ts(8,225): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/finance.ts(9,72): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/database/repositories/finance.ts(9,153): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/database/repositories/finance.ts(9,326): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/finance.ts(9,332): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/finance.ts(9,350): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/finance.ts(9,497): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/finance.ts(9,748): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/database/repositories/finance.ts(9,780): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/obligations.ts(1,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/database/repositories/obligations.ts(3,9): error TS2305: Module '"../../../packages/domain/planning"' has no exported member 'dueDate'.
+src/database/repositories/obligations.ts(6,50): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/database/repositories/obligations.ts(6,92): error TS2550: Property 'isInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/database/repositories/obligations.ts(7,41): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/obligations.ts(7,47): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/obligations.ts(9,160): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/obligations.ts(9,166): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/obligations.ts(9,191): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/obligations.ts(12,133): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/obligations.ts(12,139): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/obligations.ts(12,157): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/savings.ts(1,25): error TS2307: Cannot find module 'expo-crypto' or its corresponding type declarations.
+src/database/repositories/savings.ts(6,107): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+src/database/repositories/savings.ts(7,103): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/database/repositories/savings.ts(7,109): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/database/repositories/savings.ts(7,127): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/savings.ts(7,269): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/savings.ts(7,526): error TS2347: Untyped function calls may not accept type arguments.
+src/database/repositories/savings.ts(7,644): error TS2347: Untyped function calls may not accept type arguments.
+src/modules/auth/context.tsx(1,77): error TS2307: Cannot find module 'react' or its corresponding type declarations.
+src/modules/auth/context.tsx(4,69): error TS6142: Module '../../components/Screen' was resolved to '/mnt/data/v11/finanza-personal-final/src/components/Screen.tsx', but '--jsx' is not set.
+src/modules/auth/context.tsx(9,90): error TS7006: Parameter '_event' implicitly has an 'any' type.
+src/modules/auth/context.tsx(9,97): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/modules/auth/context.tsx(11,16): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/modules/auth/context.tsx(12,20): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,8): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,41): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,48): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,204): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,206): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,338): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,426): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,584): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,651): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,719): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/modules/auth/context.tsx(13,796): error TS17004: Cannot use JSX unless the '--jsx' flag is provided.
+src/services/supabase.ts(2,28): error TS2307: Cannot find module '@supabase/supabase-js' or its corresponding type declarations.
+src/services/supabase.ts(3,30): error TS2307: Cannot find module 'expo-secure-store' or its corresponding type declarations.
+src/services/supabase.ts(6,251): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/services/supabase.ts(6,451): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/stores/ui.ts(1,22): error TS2307: Cannot find module 'zustand' or its corresponding type declarations.
+src/stores/ui.ts(2,69): error TS7006: Parameter 'set' implicitly has an 'any' type.
+src/stores/ui.ts(2,109): error TS7006: Parameter 's' implicitly has an 'any' type.
+src/sync/engine/pull.ts(5,417): error TS2705: An async function or method in ES5 requires the 'Promise' constructor.  Make sure you have a declaration for the 'Promise' constructor or include 'ES2015' in your '--lib' option.
+src/sync/engine/pull.ts(5,423): error TS7006: Parameter 't' implicitly has an 'any' type.
+src/sync/engine/pull.ts(5,808): error TS2550: Property 'includes' does not exist on type 'string[]'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2016' or later.
+src/sync/engine/pull.ts(5,902): error TS2550: Property 'isSafeInteger' does not exist on type 'NumberConstructor'. Do you need to change your target library? Try changing the 'lib' compiler option to 'es2015' or later.
+tsconfig.json(2,14): error TS6053: File 'expo/tsconfig.base' not found.

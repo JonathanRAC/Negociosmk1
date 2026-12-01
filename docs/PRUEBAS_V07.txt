@@ -1,0 +1,122 @@
+
+> finanza-personal@0.7.0 test
+> node --experimental-strip-types --test tests/*.test.cjs
+
+TAP version 13
+# Subtest: 60 named views in registry
+ok 1 - 60 named views in registry
+  ---
+  duration_ms: 0.87781
+  type: 'test'
+  ...
+# Subtest: dynamic route and confirmation modal exist
+ok 2 - dynamic route and confirmation modal exist
+  ---
+  duration_ms: 0.269706
+  type: 'test'
+  ...
+# (node:3750) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: exact minor units
+ok 3 - exact minor units
+  ---
+  duration_ms: 3.990203
+  type: 'test'
+  ...
+# Subtest: reject invalid amounts
+ok 4 - reject invalid amounts
+  ---
+  duration_ms: 0.377403
+  type: 'test'
+  ...
+# Subtest: safe arithmetic
+ok 5 - safe arithmetic
+  ---
+  duration_ms: 0.464672
+  type: 'test'
+  ...
+# Subtest: monthly due dates
+ok 6 - monthly due dates
+  ---
+  duration_ms: 0.318494
+  type: 'test'
+  ...
+# (node:3756) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: calendar validation
+ok 7 - calendar validation
+  ---
+  duration_ms: 1.110956
+  type: 'test'
+  ...
+# Subtest: fixed before percentages, no over-allocation
+ok 8 - fixed before percentages, no over-allocation
+  ---
+  duration_ms: 1.488745
+  type: 'test'
+  ...
+# Subtest: purchase respects reservations
+ok 9 - purchase respects reservations
+  ---
+  duration_ms: 0.311077
+  type: 'test'
+  ...
+# (node:3770) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: aporte y retiro no modifican saldo
+ok 10 - aporte y retiro no modifican saldo
+  ---
+  duration_ms: 0.626434
+  type: 'test'
+  ...
+# Subtest: rechaza sobreasignación y retiro excesivo
+ok 11 - rechaza sobreasignación y retiro excesivo
+  ---
+  duration_ms: 1.001337
+  type: 'test'
+  ...
+# Subtest: permite liberar reserva en déficit
+ok 12 - permite liberar reserva en déficit
+  ---
+  duration_ms: 0.267233
+  type: 'test'
+  ...
+# Subtest: Android y SQLCipher configurados
+ok 13 - Android y SQLCipher configurados
+  ---
+  duration_ms: 0.719856
+  type: 'test'
+  ...
+# Subtest: Router y rutas base
+ok 14 - Router y rutas base
+  ---
+  duration_ms: 0.247064
+  type: 'test'
+  ...
+# Subtest: Entorno sin secretos
+ok 15 - Entorno sin secretos
+  ---
+  duration_ms: 0.142277
+  type: 'test'
+  ...
+# Subtest: ten module routes exist
+ok 16 - ten module routes exist
+  ---
+  duration_ms: 0.769174
+  type: 'test'
+  ...
+# Subtest: dark default configured
+ok 17 - dark default configured
+  ---
+  duration_ms: 0.84161
+  type: 'test'
+  ...
+1..17
+# tests 17
+# suites 0
+# pass 17
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 217.863281

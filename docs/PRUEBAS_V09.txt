@@ -1,0 +1,162 @@
+
+> finanza-personal@0.9.0 test
+> node --experimental-strip-types --test tests/*.test.cjs
+
+TAP version 13
+# (node:4449) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: capital e interés separados
+ok 1 - capital e interés separados
+  ---
+  duration_ms: 1.64027
+  type: 'test'
+  ...
+# Subtest: interés no reduce capital
+ok 2 - interés no reduce capital
+  ---
+  duration_ms: 1.415429
+  type: 'test'
+  ...
+# Subtest: rechaza exceso y montos inválidos
+ok 3 - rechaza exceso y montos inválidos
+  ---
+  duration_ms: 0.411511
+  type: 'test'
+  ...
+# Subtest: 60 named views in registry
+ok 4 - 60 named views in registry
+  ---
+  duration_ms: 1.320243
+  type: 'test'
+  ...
+# Subtest: dynamic route and confirmation modal exist
+ok 5 - dynamic route and confirmation modal exist
+  ---
+  duration_ms: 0.464398
+  type: 'test'
+  ...
+# (node:4451) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: exact minor units
+ok 6 - exact minor units
+  ---
+  duration_ms: 3.821498
+  type: 'test'
+  ...
+# Subtest: reject invalid amounts
+ok 7 - reject invalid amounts
+  ---
+  duration_ms: 0.518506
+  type: 'test'
+  ...
+# Subtest: safe arithmetic
+ok 8 - safe arithmetic
+  ---
+  duration_ms: 0.410461
+  type: 'test'
+  ...
+# Subtest: monthly due dates
+ok 9 - monthly due dates
+  ---
+  duration_ms: 0.273266
+  type: 'test'
+  ...
+# (node:4470) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: pagos parciales y límite
+ok 10 - pagos parciales y límite
+  ---
+  duration_ms: 1.497889
+  type: 'test'
+  ...
+# Subtest: sueldo único y completo
+ok 11 - sueldo único y completo
+  ---
+  duration_ms: 1.583762
+  type: 'test'
+  ...
+# Subtest: presupuesto excedido
+ok 12 - presupuesto excedido
+  ---
+  duration_ms: 1.316841
+  type: 'test'
+  ...
+# (node:4477) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: calendar validation
+ok 13 - calendar validation
+  ---
+  duration_ms: 1.204621
+  type: 'test'
+  ...
+# Subtest: fixed before percentages, no over-allocation
+ok 14 - fixed before percentages, no over-allocation
+  ---
+  duration_ms: 0.980236
+  type: 'test'
+  ...
+# Subtest: purchase respects reservations
+ok 15 - purchase respects reservations
+  ---
+  duration_ms: 0.145283
+  type: 'test'
+  ...
+# (node:4484) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: aporte y retiro no modifican saldo
+ok 16 - aporte y retiro no modifican saldo
+  ---
+  duration_ms: 0.735346
+  type: 'test'
+  ...
+# Subtest: rechaza sobreasignación y retiro excesivo
+ok 17 - rechaza sobreasignación y retiro excesivo
+  ---
+  duration_ms: 0.998262
+  type: 'test'
+  ...
+# Subtest: permite liberar reserva en déficit
+ok 18 - permite liberar reserva en déficit
+  ---
+  duration_ms: 0.119073
+  type: 'test'
+  ...
+# Subtest: Android y SQLCipher configurados
+ok 19 - Android y SQLCipher configurados
+  ---
+  duration_ms: 0.97036
+  type: 'test'
+  ...
+# Subtest: Router y rutas base
+ok 20 - Router y rutas base
+  ---
+  duration_ms: 0.301763
+  type: 'test'
+  ...
+# Subtest: Entorno sin secretos
+ok 21 - Entorno sin secretos
+  ---
+  duration_ms: 0.246116
+  type: 'test'
+  ...
+# Subtest: ten module routes exist
+ok 22 - ten module routes exist
+  ---
+  duration_ms: 1.150894
+  type: 'test'
+  ...
+# Subtest: dark default configured
+ok 23 - dark default configured
+  ---
+  duration_ms: 1.028959
+  type: 'test'
+  ...
+1..23
+# tests 23
+# suites 0
+# pass 23
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 363.868116

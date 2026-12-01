@@ -1,0 +1,2 @@
+# v0.14.0
+Se elimina la aceptación silenciosa de conflictos en pull para cuentas, categorías y movimientos básicos. Se compara cada registro existente con el remoto y se aborta la transacción si difieren. No se sobrescriben datos locales. Se añaden tres pruebas unitarias. No existe todavía interfaz de resolución, sincronización de módulos especializados, ni validación integral de snapshots. No se ha compilado React Native ni ejecutado PostgreSQL. Las fases del plan maestro siguen abiertas.

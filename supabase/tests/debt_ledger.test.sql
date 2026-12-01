@@ -1,0 +1,17 @@
+begin;
+create extension if not exists pgtap with schema extensions;
+set local search_path=public,extensions;
+select plan(7);
+insert into auth.users(id) values ('10000000-0000-4000-8000-000000000011');
+select set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000011',true);
+select public.create_financial_account('20000000-0000-4000-8000-000000000011','Cash','cash','BOB');
+select lives_ok($$select public.open_debt('30000000-0000-4000-8000-000000000011','40000000-0000-4000-8000-000000000011','20000000-0000-4000-8000-000000000011','Creditor','payable',1000,current_date,false)$$,'open loan');
+select is((select balance_minor from public.account_balances where id='20000000-0000-4000-8000-000000000011'),1000::numeric,'cash received');
+select lives_ok($$select public.pay_debt('30000000-0000-4000-8000-000000000012','40000000-0000-4000-8000-000000000011',300,20,current_date)$$,'partial payment');
+select lives_ok($$select public.pay_debt('30000000-0000-4000-8000-000000000012','40000000-0000-4000-8000-000000000011',300,20,current_date)$$,'retry');
+select is((select balance_minor from public.account_balances where id='20000000-0000-4000-8000-000000000011'),680::numeric,'cash after payment');
+select throws_ok($$select public.pay_debt('30000000-0000-4000-8000-000000000013','40000000-0000-4000-8000-000000000011',701,0,current_date)$$,'P0001','invalid principal or date','reject overpayment');
+select is((select sum(principal_minor) from public.debt_payments where debt_id='40000000-0000-4000-8000-000000000011'),300::numeric,'principal recorded once');
+set constraints all immediate;
+select * from finish();
+rollback;

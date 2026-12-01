@@ -1,0 +1,2 @@
+# SRS-001 — referencia
+El SRS completo de 208 RF y 40 RNF se encuentra en la conversación de aprobación; este archivo es solo un índice de alcance, no una copia íntegra. Android, offline-first, mes calendario, sueldo confirmado, finanzas individuales, multimoneda, presupuestos manuales y automáticos, deudas, préstamos, universidad, ahorro, simulador, registro bancario manual y Freemium. Fase 01 prepara infraestructura para RNF-027 a 030 y RF-175; no declara cumplimiento funcional.

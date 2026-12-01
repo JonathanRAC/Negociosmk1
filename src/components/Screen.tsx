@@ -1,0 +1,13 @@
+import {PropsWithChildren} from 'react';
+import {ScrollView,Text,View,Pressable,TextInput,TextInputProps} from 'react-native';
+import {SafeAreaView} from 'react-native-safe-area-context';
+import {useRouter} from 'expo-router';
+import {create} from 'zustand';
+export const useTheme=create<{dark:boolean;toggle:()=>void}>(set=>({dark:true,toggle:()=>set(s=>({dark:!s.dark}))}));
+export const usePalette=()=>useTheme(s=>s.dark)?{bg:'#0C1412',panel:'#17231F',hero:'#143D30',text:'#F0F7F3',muted:'#91A79D',accent:'#65DDA5',danger:'#FF8585',line:'#36594A'}:{bg:'#F4F7F5',panel:'#FFFFFF',hero:'#DCEFE5',text:'#16382C',muted:'#52665C',accent:'#167653',danger:'#A52C35',line:'#C7D8CE'};
+export function Screen({title,children,back=false}:PropsWithChildren<{title:string;back?:boolean}>){const p=usePalette(),r=useRouter();return <SafeAreaView edges={['top','left','right','bottom']} style={{flex:1,backgroundColor:p.bg}}><ScrollView keyboardShouldPersistTaps="handled" contentContainerStyle={{padding:20,gap:16}}>{back&&<Action title="‹ Volver" onPress={()=>r.canGoBack()?r.back():r.replace('/')} secondary/>}<Text style={{color:p.muted,fontSize:13}}>FINANZA PERSONAL</Text><Text accessibilityRole="header" style={{fontSize:30,fontWeight:'700',color:p.text}}>{title}</Text>{children}</ScrollView></SafeAreaView>}
+export function Panel({children,hero=false}:PropsWithChildren<{hero?:boolean}>){const p=usePalette();return <View style={{padding:18,borderRadius:20,gap:12,backgroundColor:hero?p.hero:p.panel}}>{children}</View>}
+export function Copy({children,muted=false}:PropsWithChildren<{muted?:boolean}>){const p=usePalette();return <Text style={{fontSize:15,color:muted?p.muted:p.text}}>{children}</Text>}
+export function Metric({label,value}: {label:string;value:string}){const p=usePalette();return <View style={{gap:6}}><Copy muted>{label}</Copy><Text style={{fontSize:28,fontWeight:'700',color:p.text}}>{value}</Text></View>}
+export function Action({title,onPress,disabled=false,secondary=false}: {title:string;onPress:()=>void;disabled?:boolean;secondary?:boolean}){const p=usePalette();return <Pressable accessibilityRole="button" accessibilityState={{disabled}} disabled={disabled} onPress={onPress} style={{padding:14,borderRadius:14,backgroundColor:secondary?p.panel:p.accent,opacity:disabled?.45:1,borderWidth:secondary?1:0,borderColor:p.line}}><Text style={{textAlign:'center',fontWeight:'700',color:secondary?p.text:(p.bg==='#0C1412'?'#0C1412':'#FFFFFF')}}>{title}</Text></Pressable>}
+export function Input(props:TextInputProps){const p=usePalette();return <TextInput {...props} placeholderTextColor={p.muted} style={[{borderWidth:1,borderColor:p.line,borderRadius:12,padding:13,color:p.text,backgroundColor:p.bg},props.style]}/>}

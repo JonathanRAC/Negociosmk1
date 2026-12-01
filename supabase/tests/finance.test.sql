@@ -1,0 +1,18 @@
+begin;
+create extension if not exists pgtap with schema extensions;
+set local search_path=public,extensions;
+select plan(7);
+insert into auth.users(id) values ('10000000-0000-4000-8000-000000000001'),('10000000-0000-4000-8000-000000000002');
+set local role authenticated;
+select set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000001',true);
+select lives_ok($$select public.create_financial_account('20000000-0000-4000-8000-000000000001','Cash','cash','BOB')$$,'create account');
+select lives_ok($$select public.create_category('30000000-0000-4000-8000-000000000001','Salary','income')$$,'create category');
+select lives_ok($$select public.record_financial_event('40000000-0000-4000-8000-000000000001','income','20000000-0000-4000-8000-000000000001',400000,current_date,null,'30000000-0000-4000-8000-000000000001')$$,'income');
+select lives_ok($$select public.record_financial_event('40000000-0000-4000-8000-000000000001','income','20000000-0000-4000-8000-000000000001',400000,current_date,null,'30000000-0000-4000-8000-000000000001')$$,'retry');
+select is((select balance_minor from public.account_balances),400000::numeric,'no duplicate balance');
+select throws_ok($$delete from public.postings$$,'42501',null,'direct deletion denied');
+set constraints all immediate;
+select set_config('request.jwt.claim.sub','10000000-0000-4000-8000-000000000002',true);
+select is((select count(*) from public.accounts),0::bigint,'other user cannot read');
+select * from finish();
+rollback;

@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Finanza Personal",
+    "slug": "finanza-personal",
+    "version": "0.14.0",
+    "scheme": "finanzapersonal",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "android": {
+      "package": "com.finanzapersonal.app",
+      "allowBackup": false
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-sqlite",
+        {
+          "useSQLCipher": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

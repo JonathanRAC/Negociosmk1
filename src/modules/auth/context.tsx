@@ -1,0 +1,13 @@
+import {createContext,useContext,useEffect,useState,PropsWithChildren} from 'react';
+import {backend} from '../../services/supabase';
+import {DB,openLocal} from '../../database/local';
+import {Screen,Panel,Copy,Action as Button,Input as TextInput} from '../../components/Screen';
+
+const Context=createContext<{db:DB,user:string}|null>(null);
+export function useFinance(){const c=useContext(Context);if(!c)throw Error('Sin sesión');return c;}
+export function FinanceProvider({children}:PropsWithChildren){const [user,U]=useState<string|null>(null),[db,D]=useState<DB|null>(null),[ready,R]=useState(false),[email,E]=useState(''),[password,P]=useState(''),[message,M]=useState(''),[mode,F]=useState<'login'|'register'|'reset'>('login'),[busy,B]=useState(false);
+useEffect(()=>{if(!backend){R(true);return;}const {data}=backend.auth.onAuthStateChange((_event,s)=>{U(s?.user.id??null);R(true);});return ()=>data.subscription.unsubscribe();},[]);
+useEffect(()=>{D(null);if(!user)return;let cancelled=false;let opened:DB|undefined;openLocal(user).then(x=>{opened=x;if(cancelled)void x.closeAsync();else D(x);}).catch(e=>M(String(e)));return()=>{cancelled=true;if(opened)void opened.closeAsync();};},[user]);
+async function login(register:boolean){if(!backend||busy)return;B(true);M('');try{if(!email.includes('@'))throw Error('Correo inválido');if(mode==='reset'){const x=await backend.auth.resetPasswordForEmail(email);if(x.error)throw x.error;M('Si existe la cuenta, recibirás instrucciones.');return;}if(password.length<8)throw Error('Contraseña: mínimo 8 caracteres');const r=register?await backend.auth.signUp({email,password}):await backend.auth.signInWithPassword({email,password});if(r.error)throw r.error;M(register?'Revisa tu correo para confirmar.':'');P('');}catch(e){M(String(e));}finally{B(false);}}
+if(user&&db)return <Context.Provider value={{db,user}}>{children}</Context.Provider>;
+return <Screen title="Finanza Personal"><Panel><Copy>{!ready?'Cargando sesión…':user?'Abriendo base cifrada…':!backend?'Configura Supabase en .env':'Accede a tus finanzas'}</Copy>{!user&&ready&&backend&&<><TextInput placeholder="Correo" autoCapitalize="none" keyboardType="email-address" value={email} onChangeText={E}/>{mode!=='reset'&&<TextInput placeholder="Contraseña" secureTextEntry value={password} onChangeText={P}/>}<Button disabled={busy} title={mode==='login'?'Ingresar':mode==='register'?'Crear cuenta':'Enviar recuperación'} onPress={()=>void login(mode==='register')}/><Button secondary title="Iniciar sesión" onPress={()=>F('login')}/><Button secondary title="Crear cuenta" onPress={()=>F('register')}/><Button secondary title="Recuperar contraseña" onPress={()=>F('reset')}/></>}<Copy>{message}</Copy></Panel></Screen>;}

@@ -1,0 +1,2 @@
+# Reglas obligatorias
+Leer docs/ antes de modificar. Android offline-first. SQLite fuente local, servidor autoridad de comandos aceptados. No usar floats para dinero. No duplicar reservas ni contabilizar capital de préstamos como ingreso/gasto. Partidas balanceadas, reversión auditada, UUID e idempotencia. RLS y aislamiento por propietario. No exponer secretos. No implementar módulos fuera de fase sin aprobación. Ejecutar pruebas y documentar fallos; no afirmar compilación sin evidencia. Mantener trazabilidad RF/RNF y actualizar CHANGELOG.

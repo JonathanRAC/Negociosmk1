@@ -1,0 +1,86 @@
+TAP version 13
+# (node:2926) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: exact minor units
+ok 1 - exact minor units
+  ---
+  duration_ms: 1.724434
+  type: 'test'
+  ...
+# Subtest: reject invalid amounts
+ok 2 - reject invalid amounts
+  ---
+  duration_ms: 0.279086
+  type: 'test'
+  ...
+# Subtest: safe arithmetic
+ok 3 - safe arithmetic
+  ---
+  duration_ms: 0.164895
+  type: 'test'
+  ...
+# Subtest: monthly due dates
+ok 4 - monthly due dates
+  ---
+  duration_ms: 0.120431
+  type: 'test'
+  ...
+# (node:2927) ExperimentalWarning: Type Stripping is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: calendar validation
+ok 5 - calendar validation
+  ---
+  duration_ms: 1.418046
+  type: 'test'
+  ...
+# Subtest: fixed before percentages, no over-allocation
+ok 6 - fixed before percentages, no over-allocation
+  ---
+  duration_ms: 1.103674
+  type: 'test'
+  ...
+# Subtest: purchase respects reservations
+ok 7 - purchase respects reservations
+  ---
+  duration_ms: 0.149786
+  type: 'test'
+  ...
+# Subtest: Android y SQLCipher configurados
+ok 8 - Android y SQLCipher configurados
+  ---
+  duration_ms: 0.838172
+  type: 'test'
+  ...
+# Subtest: Router y rutas base
+ok 9 - Router y rutas base
+  ---
+  duration_ms: 0.243911
+  type: 'test'
+  ...
+# Subtest: Entorno sin secretos
+ok 10 - Entorno sin secretos
+  ---
+  duration_ms: 0.148266
+  type: 'test'
+  ...
+# Subtest: ten module routes exist
+ok 11 - ten module routes exist
+  ---
+  duration_ms: 0.994206
+  type: 'test'
+  ...
+# Subtest: dark default configured
+ok 12 - dark default configured
+  ---
+  duration_ms: 0.791063
+  type: 'test'
+  ...
+1..12
+# tests 12
+# suites 0
+# pass 12
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 146.609305
